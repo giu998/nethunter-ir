@@ -2,6 +2,10 @@
 
 A local-first infrared remote for Android, built around the [Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) database. Browse IR remotes, search by category/brand/model, and transmit commands through the phone's IR blaster. No account, no cloud, no network permission.
 
+Built for phones used with Kali NetHunter, but it does **not** require NetHunter or root: it runs on any Android 7+ device with an IR emitter.
+
+[Download the signed APK](../../releases/latest) · [File guide](FILES.md)
+
 ![Main screen](docs/screenshot-main.png)
 
 ## Features
@@ -32,17 +36,19 @@ Only protocols supported by the built-in encoder are enabled. Other commands rem
 
 ## Download
 
-Prebuilt APKs are attached to [GitHub Releases](../../releases/latest). The full source code is in this repository.
+Signed APKs are attached to [GitHub Releases](../../releases/latest). The full source code is in this repository.
 
 ## Install
 
-Build the debug APK locally:
+Download the latest signed APK from [Releases](../../releases/latest) and install it on the phone.
+
+To build a debug APK locally:
 
 ```bash
 ./gradlew assembleDebug
 ```
 
-The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Install it with:
+The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Install it with:
 
 ```bash
 adb install -r app/build/outputs/apk/debug/app-debug.apk
@@ -73,6 +79,10 @@ The `_Converted_` directory contains many duplicates and can be omitted. The app
 Set `ANDROID_HOME` (or `sdk.dir` in `local.properties`) to an SDK that contains Android 34 and Build Tools 34.0.0.
 
 The JVM test suite covers the parser, encoder, search normalizer, and Universal Power planning. There are 19 tests per build variant (38 executions total).
+
+## Release signing
+
+Release APKs are signed with a local keystore. The keystore and `keystore.properties` are intentionally not committed. Without that file, `assembleRelease` still builds but leaves the APK unsigned.
 
 ## Project structure
 

@@ -22,3 +22,4 @@ app/build/
 *.keystore
 
 !gradle/wrapper/gradle-wrapper.jar
+keystore.properties

@@ -6,7 +6,7 @@ Short description of every tracked file in this repository.
 
 | File | Description |
 | --- | --- |
-| `app/build.gradle.kts` | Android app module: SDK levels, version `1.1.1`, build types and Kotlin/Java setup. The namespace is `com.giu998.nethunterir`; the application ID stays `com.cyberdeck.irdb` so existing test installs keep their data. |
+| `app/build.gradle.kts` | Android app module: SDK levels, version `1.1.2`, build types and Kotlin/Java setup. The namespace is `com.giu998.nethunterir`; the application ID stays `com.cyberdeck.irdb` so existing installs keep their data. Release builds are signed from a local, uncommitted `keystore.properties`. |
 | `app/proguard-rules.pro` | Empty ProGuard/R8 rule file reserved for release shrinking. |
 | `build.gradle.kts` | Root Gradle build: Android and Kotlin plugin versions. |
 | `settings.gradle.kts` | Gradle project name and repositories. |
@@ -18,7 +18,7 @@ Short description of every tracked file in this repository.
 | `.gitignore` | Ignores local SDK paths, build output and IDE files. |
 | `.github/workflows/android.yml` | GitHub Actions CI: builds, tests, lints and uploads the debug APK. |
 | `LICENSE` | MIT license for the application source. |
-| `README.md` | Project overview, features, install/build instructions and screenshots. |
+| `README.md` | Project homepage: overview, features, signed APK download, install/build instructions and screenshots. |
 | `FILES.md` | This file guide. |
 
 ## Android manifest and resources
