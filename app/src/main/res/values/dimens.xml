@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">18dp</dimen>
+    <dimen name="panel_padding">16dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">14dp</dimen>
+    <dimen name="space_l">20dp</dimen>
+    <dimen name="corner">10dp</dimen>
+    <dimen name="command_min_height">70dp</dimen>
+</resources>

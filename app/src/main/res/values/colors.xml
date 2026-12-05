@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyber_bg_deep">#020604</color>
+    <color name="cyber_bg">#050D0A</color>
+    <color name="cyber_surface">#0A1913</color>
+    <color name="cyber_surface_high">#10271E</color>
+    <color name="cyber_outline">#245842</color>
+    <color name="cyber_outline_soft">#183B2D</color>
+    <color name="neon_green">#5CFFA3</color>
+    <color name="neon_green_dim">#2C7F53</color>
+    <color name="neon_cyan">#46E6FF</color>
+    <color name="text_primary">#D8FFF0</color>
+    <color name="text_secondary">#80AE99</color>
+    <color name="danger">#FF7070</color>
+    <color name="danger_dim">#662A2A</color>
+    <color name="console_black">#06100C</color>
+</resources>

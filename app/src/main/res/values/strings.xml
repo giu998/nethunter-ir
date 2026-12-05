@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">NetHunter IR</string>
+    <string name="main_title">NETHUNTER // IR</string>
+    <string name="main_subtitle">LOCAL INFRARED CONTROL · OFFLINE</string>
+    <string name="main_signal_ready">IR EMITTER ONLINE</string>
+    <string name="main_signal_missing">NO IR EMITTER</string>
+    <string name="main_signal_unknown">CHECKING HARDWARE…</string>
+    <string name="select_folder">SELECT FLIPPER-IRDB</string>
+    <string name="rescan_folder">RESCAN FOLDER</string>
+    <string name="change_folder">CHANGE FOLDER ›</string>
+    <string name="search_hint">Search category, brand, model…</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="filter_all_brands">All brands</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_favorites">FAVORITES</string>
+    <string name="filter_recent">RECENTS</string>
+    <string name="favorite_star_outline">☆</string>
+    <string name="favorite_star_filled">★</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="scanning">INDEXING IN PROGRESS…</string>
+    <string name="scanning_progress">INDEXING… %1$d / %2$d FILES</string>
+    <string name="scan_idle">Index ready · %1$s</string>
+    <string name="scan_result" tools:ignore="PluralsCandidate">%1$d files · %2$d remotes · %3$d commands</string>
+    <string name="scan_warnings" tools:ignore="PluralsCandidate">%1$d files skipped or invalid</string>
+    <string name="empty_database">No remotes indexed.\nSelect the Flipper-IRDB folder or use the bundled samples.</string>
+    <string name="empty_signal">[ NO SIGNAL ]</string>
+    <string name="remote_tag">REMOTE // IR</string>
+    <string name="empty_filter">No results for the current filters.</string>
+    <string name="empty_favorites">No favorite remotes yet.\nTap the star on a remote to add it.</string>
+    <string name="empty_recent">No recent remotes yet.</string>
+    <string name="remote_count">%1$d REMOTES</string>
+    <string name="remote_command_count" tools:ignore="PluralsCandidate">%1$d commands · %2$d supported</string>
+    <string name="universal_power">UNIVERSAL POWER // TV-B-GONE</string>
+    <string name="universal_requires_database">Remote index not available yet.</string>
+    <string name="back">‹ BACK</string>
+    <string name="remote_ready">READY // SELECT A COMMAND</string>
+    <string name="remote_tx" tools:ignore="PluralsCandidate">TX ▸ %1$s · %2$.1f kHz · %3$d ms · %4$d pulses</string>
+    <string name="remote_error">ERROR ▸ %1$s</string>
+    <string name="remote_unsupported_summary" tools:ignore="PluralsCandidate">%1$d commands not supported by this encoder</string>
+    <string name="remote_no_commands">This file contains no readable commands.</string>
+    <string name="remote_unavailable">Remote unavailable.</string>
+    <string name="command_ready">READY</string>
+    <string name="command_raw">RAW · %1$.1f kHz</string>
+    <string name="universal_title">UNIVERSAL POWER</string>
+    <string name="universal_subtitle">TV-B-GONE · LOCAL DATABASE · 150 ms GAP</string>
+    <string name="universal_description" tools:ignore="Typos">Sends the Power and Power_off codes of every TV in your Flipper-IRDB in order, starting with the most common brands. You can stop the sequence at any time. No network permission required.</string>
+    <string name="universal_start">START SEQUENCE</string>
+    <string name="universal_stop">STOP</string>
+    <string name="universal_progress">%1$d / %2$d · %3$s</string>
+    <string name="universal_waiting">Ready. Point the phone at the device.</string>
+    <string name="universal_no_codes">No supported Power codes found for TV brands. Select a Flipper-IRDB folder containing TVs/.</string>
+    <string name="universal_finished">SEQUENCE COMPLETE · %1$d CODES</string>
+    <string name="universal_stopped">SEQUENCE STOPPED</string>
+    <string name="universal_log_tx">[%1$03d/%2$03d] %3$s · %4$s · %5$s</string>
+    <string name="universal_log_error">[%1$03d/%2$03d] ERROR %3$s · %4$s</string>
+    <string name="universal_duration" tools:ignore="PluralsCandidate">%1$d unique codes · estimated duration %2$s</string>
+    <string name="universal_seconds">%1$d s</string>
+    <string name="saf_unavailable">Folder picker unavailable on this device.</string>
+    <string name="saf_permission_error">Persistent permission not granted. Try selecting the folder again.</string>
+    <string name="storage_scope_note">Access limited to the selected folder through Storage Access Framework.</string>
+    <string name="ir_not_supported">This phone does not expose ConsumerIrManager. Database browsing is still available.</string>
+    <string name="model_meta">%1$s // %2$s</string>
+    <string name="source_asset">BUNDLED</string>
+    <string name="source_document">SAF</string>
+    <string name="selected_folder">Selected folder</string>
+    <string name="ir_no_emitter">No IR emitter available</string>
+    <string name="ir_frequency_unsupported">Frequency %1$.1f kHz is not supported by this phone</string>
+    <string name="ir_invalid_pattern">Invalid IR pattern</string>
+    <string name="ir_permission_denied">TRANSMIT_IR permission denied</string>
+    <string name="ir_transmit_failed">IR transmission failed</string>
+    <string name="ir_signal_invalid">Invalid signal</string>
+    <string name="ir_signal_not_encodable">Signal cannot be encoded</string>
+</resources>

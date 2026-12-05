@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">NetHunter IR</string>
+    <string name="main_title">NETHUNTER // IR</string>
+    <string name="main_subtitle">LOCAL INFRARED CONTROL · OFFLINE</string>
+    <string name="main_signal_ready">EMETTITORE IR ONLINE</string>
+    <string name="main_signal_missing">NESSUN EMETTITORE IR</string>
+    <string name="main_signal_unknown">VERIFICA HARDWARE…</string>
+    <string name="select_folder">SELEZIONA FLIPPER-IRDB</string>
+    <string name="rescan_folder">RISCANSIONA CARTELLA</string>
+    <string name="change_folder">CAMBIA CARTELLA ›</string>
+    <string name="search_hint">Cerca categoria, marca, modello…</string>
+    <string name="filter_all_categories">Tutte le categorie</string>
+    <string name="filter_all_brands">Tutte le marche</string>
+    <string name="filter_all">TUTTI</string>
+    <string name="filter_favorites">PREFERITI</string>
+    <string name="filter_recent">RECENTI</string>
+    <string name="favorite_star_outline">☆</string>
+    <string name="favorite_star_filled">★</string>
+    <string name="favorite_add">Aggiungi ai preferiti</string>
+    <string name="favorite_remove">Rimuovi dai preferiti</string>
+    <string name="scanning">INDICIZZAZIONE IN CORSO…</string>
+    <string name="scanning_progress">INDICIZZAZIONE… %1$d / %2$d FILE</string>
+    <string name="scan_idle">Indice pronto · %1$s</string>
+    <string name="scan_result" tools:ignore="PluralsCandidate">%1$d file · %2$d telecomandi · %3$d comandi</string>
+    <string name="scan_warnings" tools:ignore="PluralsCandidate">%1$d file ignorati o non validi</string>
+    <string name="empty_database">Nessun telecomando indicizzato.\nSeleziona la cartella Flipper-IRDB oppure usa i sample inclusi.</string>
+    <string name="empty_signal">[ NO SIGNAL ]</string>
+    <string name="remote_tag">REMOTE // IR</string>
+    <string name="empty_filter">Nessun risultato per i filtri correnti.</string>
+    <string name="empty_favorites">Nessun telecomando preferito.\nTocca la stella su un telecomando per aggiungerlo.</string>
+    <string name="empty_recent">Nessun telecomando recente.</string>
+    <string name="remote_count">%1$d TELECOMANDI</string>
+    <string name="remote_command_count" tools:ignore="PluralsCandidate">%1$d comandi · %2$d supportati</string>
+    <string name="universal_power">UNIVERSAL POWER // TV-B-GONE</string>
+    <string name="universal_requires_database">Indice telecomandi non ancora disponibile.</string>
+    <string name="back">‹ INDIETRO</string>
+    <string name="remote_ready">PRONTO // SELEZIONA UN COMANDO</string>
+    <string name="remote_tx" tools:ignore="PluralsCandidate">TX ▸ %1$s · %2$.1f kHz · %3$d ms · %4$d impulsi</string>
+    <string name="remote_error">ERRORE ▸ %1$s</string>
+    <string name="remote_unsupported_summary" tools:ignore="PluralsCandidate">%1$d comandi non supportati da questo encoder</string>
+    <string name="remote_no_commands">Questo file non contiene comandi leggibili.</string>
+    <string name="remote_unavailable">Telecomando non disponibile.</string>
+    <string name="command_ready">PRONTO</string>
+    <string name="command_raw">RAW · %1$.1f kHz</string>
+    <string name="universal_title">UNIVERSAL POWER</string>
+    <string name="universal_subtitle">TV-B-GONE · DATABASE LOCALE · 150 ms GAP</string>
+    <string name="universal_description" tools:ignore="Typos">Invia in ordine i codici Power e Power_off di tutte le TV presenti nel tuo Flipper-IRDB, partendo dai brand più diffusi. Puoi interrompere la sequenza in qualsiasi momento. Non serve alcun permesso di rete.</string>
+    <string name="universal_start">AVVIA SEQUENZA</string>
+    <string name="universal_stop">STOP</string>
+    <string name="universal_progress">%1$d / %2$d · %3$s</string>
+    <string name="universal_waiting">Pronto. Puntare il telefono verso il dispositivo.</string>
+    <string name="universal_no_codes">Nessun codice Power supportato trovato per i brand TV. Seleziona una cartella Flipper-IRDB contenente TVs/.</string>
+    <string name="universal_finished">SEQUENZA COMPLETATA · %1$d CODICI</string>
+    <string name="universal_stopped">SEQUENZA INTERROTTA</string>
+    <string name="universal_log_tx">[%1$03d/%2$03d] %3$s · %4$s · %5$s</string>
+    <string name="universal_log_error">[%1$03d/%2$03d] ERRORE %3$s · %4$s</string>
+    <string name="universal_duration" tools:ignore="PluralsCandidate">%1$d codici unici · durata stimata %2$s</string>
+    <string name="universal_seconds">%1$d s</string>
+    <string name="saf_unavailable">Selettore cartelle non disponibile su questo dispositivo.</string>
+    <string name="saf_permission_error">Permesso persistente non concesso. Riprova selezionando la cartella.</string>
+    <string name="storage_scope_note">Accesso limitato alla cartella scelta tramite Storage Access Framework.</string>
+    <string name="ir_not_supported">Il telefono non espone ConsumerIrManager. La navigazione del database resta disponibile.</string>
+    <string name="model_meta">%1$s // %2$s</string>
+    <string name="source_asset">BUNDLED</string>
+    <string name="source_document">SAF</string>
+    <string name="selected_folder">Cartella selezionata</string>
+    <string name="ir_no_emitter">Nessun emettitore IR disponibile</string>
+    <string name="ir_frequency_unsupported">Frequenza %1$.1f kHz non supportata dal telefono</string>
+    <string name="ir_invalid_pattern">Pattern IR non valido</string>
+    <string name="ir_permission_denied">Permesso TRANSMIT_IR negato</string>
+    <string name="ir_transmit_failed">Trasmissione IR fallita</string>
+    <string name="ir_signal_invalid">Segnale non valido</string>
+    <string name="ir_signal_not_encodable">Segnale non codificabile</string>
+</resources>
